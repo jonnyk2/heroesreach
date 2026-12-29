@@ -3,169 +3,233 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heroes' Reach — Coming to Steam in 2027</title>
-<meta name="description" content="Your road. Your army. Your kingdom. Heroes' Reach is a vast dark-fantasy online RPG: countless peoples, every kind of calling, and a world without edges. The last fire is going out. Coming to Steam in 2027.">
-<meta property="og:title" content="Heroes' Reach — Chronicles of the Hollowmark · Coming to Steam in 2027">
-<meta property="og:description" content="Your road. Your army. Your kingdom. A vast dark-fantasy online RPG.">
-<meta property="og:image" content="img/share.jpg">
-<meta name="theme-color" content="#0e0905">
-<!-- stand-in icon: the lockup's T on its crimson tile, until the finished icon exists -->
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 120 122'><rect x='6' y='10' width='108' height='114' rx='4' fill='#5a1520' stroke='#e2bd76' stroke-width='5'/><g transform='translate(60 68) scale(.8) translate(-65.25 -68)' fill='%23e2bd76'><path d='M22 30H46V33.5L41.5 36.5V99.5L46 102.5V106H22V102.5L26.5 99.5V36.5L22 33.5Z' fill-rule='evenodd'/><path d='M41 62H59V74H41Z' fill-rule='evenodd'/><path d='M54 30H78V33.5L73.5 36.5V99.5L78 102.5V106H54V102.5L58.5 99.5V36.5L54 33.5Z' fill-rule='evenodd'/><path d='M70 30H84C96 30 102 38 102 49C102 60 96 66.5 85 69L103 98L108.5 101.5V106H88L70 76ZM73.5 40H82C87 40 89.5 44 89.5 49.5C89.5 55 87 59 82 59H73.5Z' fill-rule='evenodd'/></g></svg>">
-<link rel="apple-touch-icon" href="press/heroesreach-icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<title>Heroes’ Reach, a dark fantasy action RPG in development</title>
+<meta name="description" content="Heroes’ Reach is a dark fantasy action RPG with a painted look, in development for Windows PC. See the town, the classes, the armour and the crypts as they are now.">
+<meta name="theme-color" content="#0d0817">
+<meta property="og:title" content="Heroes’ Reach">
+<meta property="og:description" content="A dark fantasy action RPG with a painted look, in development for Windows PC.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://heroesreach.com/">
+<meta property="og:image" content="https://heroesreach.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="look.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="descent-page">
-<!-- Discord: every link with class "discord" points at the never-expiring invite to #heroesreach on the ChaosVibe server. -->
-<nav class="top">
-  <a class="brand" href="#top">Heroes' Reach</a>
-  <span class="links"><a href="#gravenhold">The world</a><a href="#heroes">Heroes</a><a href="#devlog">Devlog</a></span>
-</nav>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
 
-<!-- the depth gauge: where in the 1 to 60 descent the reader is -->
-<aside class="gauge" aria-hidden="true"><span class="gauge-line"><i></i></span><b class="gauge-lv">1</b><span class="gauge-name">Gravenhold</span></aside>
-
-<header class="hero" id="top">
-  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="media/hero-poster.jpg" aria-hidden="true">
-    <source src="media/hero.webm" type="video/webm">
-    <source src="media/hero.mp4" type="video/mp4">
-  </video>
-  <div class="hero-in">
-    <!-- the approved title lockup (heroesreach-brand.md); the ribbon carries the subtitle. The same markup heads press, privacy and survey -->
-    <div class="lockup">
-      <h1 class="word">
-        <svg class="initial" viewBox="0 0 120 130" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c8"/><stop offset=".55" stop-color="#e2bd76"/><stop offset="1" stop-color="#a87631"/></linearGradient></defs><rect x="6" y="10" width="108" height="114" rx="4" fill="#5a1520" stroke="url(#ig)" stroke-width="4"/><g class="fil" fill="none" stroke="#e2bd76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="18" width="92" height="98" rx="2" stroke-width="1.2"/><rect x="17.5" y="21.5" width="85" height="91" rx="1.5" stroke-width=".6" opacity=".7"/><g><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g transform="translate(120 0) scale(-1 1)"><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g transform="translate(0 134) scale(1 -1)"><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g transform="translate(120 134) scale(-1 -1)"><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g><path d="M52 21.5C55 19 58 19 60 21.5C62 19 65 19 68 21.5M60 21.5V25"/><circle cx="60" cy="27.5" r="1.4" fill="#e2bd76" stroke="none"/></g><g transform="translate(0 134) scale(1 -1)"><path d="M52 21.5C55 19 58 19 60 21.5C62 19 65 19 68 21.5M60 21.5V25"/><circle cx="60" cy="27.5" r="1.4" fill="#e2bd76" stroke="none"/></g></g><g transform="translate(60 68) scale(0.74) translate(-60 -68)"><path d="M22 28h34v4l-6 4v22h20V36l-6-4v-4h34v4l-6 4v64l6 4v4H64v-4l6-4V74H50v26l6 4v4H22v-4l6-4V36l-6-4z" fill="url(#ig)" stroke="#3a2306" stroke-width="2" stroke-linejoin="round"/></g><path d="M44 4l6 10 10-12 10 12 6-10 4 16H40z" fill="url(#ig)" stroke="#3a2306" stroke-width="1.5"/><circle cx="60" cy="14" r="2.6" fill="#9b1b2a"/></svg>
-        <span class="rest" aria-hidden="true">eroes’</span><svg class="initial r" viewBox="0 0 120 130" aria-hidden="true"><rect x="6" y="10" width="108" height="114" rx="4" fill="#5a1520" stroke="url(#ig)" stroke-width="4"/><g class="fil" fill="none" stroke="#e2bd76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="18" width="92" height="98" rx="2" stroke-width="1.2"/><rect x="17.5" y="21.5" width="85" height="91" rx="1.5" stroke-width=".6" opacity=".7"/><g><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g transform="translate(120 0) scale(-1 1)"><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g transform="translate(0 134) scale(1 -1)"><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g transform="translate(120 134) scale(-1 -1)"><path d="M23 50C23 38 26 29 36 26.5C44 24.5 50 28.5 48.5 33.5C47.3 37.3 42.5 38 40.5 35.3C39 33.2 41 31 43 32"/><path d="M50 23C38 23 29 26 26.5 36C24.5 44 28.5 50 33.5 48.5C37.3 47.3 38 42.5 35.3 40.5C33.2 39 31 41 32 43"/><circle cx="23" cy="50" r="1.6" fill="#e2bd76" stroke="none"/><circle cx="50" cy="23" r="1.6" fill="#e2bd76" stroke="none"/></g><g><path d="M52 21.5C55 19 58 19 60 21.5C62 19 65 19 68 21.5M60 21.5V25"/><circle cx="60" cy="27.5" r="1.4" fill="#e2bd76" stroke="none"/></g><g transform="translate(0 134) scale(1 -1)"><path d="M52 21.5C55 19 58 19 60 21.5C62 19 65 19 68 21.5M60 21.5V25"/><circle cx="60" cy="27.5" r="1.4" fill="#e2bd76" stroke="none"/></g></g><g transform="translate(60 68) scale(0.74) translate(-60 -68)"><path fill-rule="evenodd" d="M22 28H66C86 28 94 38 94 50C94 63 86 70 74 73L96 100L102 104V108H80L56 77H50V100L56 104V108H22V104L28 100V36L22 32ZM50 38H62C70 38 72 43 72 51C72 59 70 64 62 65H50Z" fill="url(#ig)" stroke="#3a2306" stroke-width="2" stroke-linejoin="round"/></g><path d="M61 1C62 7 71 10 71 17C71 22 66.5 24 60 24C53.5 24 49 22 49 17C49 12.5 52 10.5 53.5 7C55 10 57 10.5 58.5 9C60 7.5 59 4 61 1Z" fill="url(#ig)" stroke="#3a2306" stroke-width="1.5" stroke-linejoin="round"/><path d="M60 12C62.3 15 65.5 16.5 65.5 20C65.5 22.3 63.3 23 60 23C56.7 23 54.5 22.3 54.5 20C54.5 16.8 57.7 15.8 60 12Z" fill="#c0391b"/><path d="M60 17.5C61.2 19 62.2 19.6 62.2 21C62.2 22 61.3 22.5 60 22.5C58.7 22.5 57.8 22 57.8 21C57.8 19.6 58.8 19 60 17.5Z" fill="#ff9a3c"/></svg><span class="rest" aria-hidden="true">each</span><span class="sr">Heroes' Reach</span>
-      </h1>
-      <svg class="ribbon" viewBox="0 0 560 92" role="img" aria-label="Chronicles of the Hollowmark">
-        <defs><linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b5520"/><stop offset=".5" stop-color="#b98a3e"/><stop offset="1" stop-color="#6a4517"/></linearGradient></defs>
-        <path d="M54 34H10l15 17-15 17h44z" fill="#6a4517" stroke="#3a2306" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M506 34h44l-15 17 15 17h-44z" fill="#6a4517" stroke="#3a2306" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M18 39h30M18 63h30M512 39h30M512 63h30" stroke="#c9a061" stroke-width="1" opacity=".55"/>
-        <path d="M72 22 54 34v34l18-12z" fill="#3f280b"/>
-        <path d="M488 22l18 12v34l-18-12z" fill="#3f280b"/>
-        <path d="M72 22Q280 52 488 22V56Q280 86 72 56z" fill="url(#rg)" stroke="#3a2306" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M78 27Q280 57 482 27M78 51Q280 81 482 51" stroke="#e8c983" stroke-width="1.1" fill="none" opacity=".75"/>
-        <path id="rbt" d="M88 44Q280 76 472 44" fill="none"/>
-        <text font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-size="15" letter-spacing="2.6" fill="#fff0c8" text-anchor="middle" dominant-baseline="middle"><textPath href="#rbt" startOffset="50%">CHRONICLES OF THE HOLLOWMARK</textPath></text>
-      </svg>
-      <div class="roundels" aria-hidden="true"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21.4" fill="#0e0b0a"/><circle cx="22" cy="22" r="19.4" fill="#1c1713" stroke="#c9963f" stroke-width="1.7"/><circle cx="22" cy="22" r="16.2" fill="none" stroke="#c9963f" stroke-opacity=".45" stroke-width=".6"/><g fill="#e6dccb"><path d="M10.6 28.8L9.8 15.6L16.4 21.8L22.1 12.2L27.7 21.6L34.3 15.4L33.5 28.9Z"/><path d="M11.2 30.6H33.1L32.6 33.4H11.6Z"/></g></svg><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21.4" fill="#0e0b0a"/><circle cx="22" cy="22" r="19.4" fill="#1c1713" stroke="#c9963f" stroke-width="1.7"/><circle cx="22" cy="22" r="16.2" fill="none" stroke="#c9963f" stroke-opacity=".45" stroke-width=".6"/><g fill="#e6dccb"><g transform="translate(22 22) scale(.96) translate(-22 -22)"><path d="M22 8.4L25.6 12.8L25.3 26.8H18.8L18.5 12.7Z"/><path d="M14.2 26.8L29.8 26.9L30.3 29.5L13.8 29.3Z"/><path d="M20.7 29.3H23.5L23.3 33.8H20.9Z"/><path d="M22.1 33.4L24.3 35.4L22.1 37.6L19.9 35.4Z"/><path d="M22 13.5V25.6" stroke="#1c1713" stroke-width="1.1" fill="none"/></g></g></svg><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21.4" fill="#0e0b0a"/><circle cx="22" cy="22" r="19.4" fill="#1c1713" stroke="#c9963f" stroke-width="1.7"/><circle cx="22" cy="22" r="16.2" fill="none" stroke="#c9963f" stroke-opacity=".45" stroke-width=".6"/><g fill="#e6dccb"><path d="M22.4 9.5C23 15 30.4 17.5 30.4 25.2C30.4 31 26.6 34.6 22 34.6C17.4 34.6 13.6 31 13.6 25.8C13.6 21.5 16.3 19.5 17.6 15.6C19.2 18 20.4 18 21 15.6C21.5 13.5 21.8 11.5 22.4 9.5Z"/><path d="M22 21.5C23.5 24 26 25.5 26 28.5C26 30.7 24.2 31.8 22 31.8C19.8 31.8 18 30.7 18 28.5C18 25.8 20.5 24.5 22 21.5Z" fill="#1c1713"/></g></svg></div>
-    </div>
-    <p class="when">Coming to Steam in 2027</p>
-    <p class="hook">The last fire in the Hollowmark is going out.</p>
-  </div>
+<header class="top">
+  <a class="brand" href="#top" aria-label="Heroes’ Reach, back to the top"><img src="img/mark.svg" alt="" width="40" height="40"></a>
+  <nav aria-label="Sections">
+    <a href="#town">Town</a>
+    <a href="#classes">Classes</a>
+    <a href="#armour">Armour</a>
+    <a href="#wild">The wild</a>
+    <a href="#crypts">Crypts</a>
+    <a href="#progress">Progress</a>
+    <a href="#news">Follow</a>
+  </nav>
 </header>
 
-<main class="descent">
-<section id="gravenhold" class="depth" data-lv="1" data-name="Gravenhold" style="--tint: 34, 22, 14">
-  <div class="split">
-    <figure class="wide"><img src="img/gravenhold.jpg" alt="The market square of Gravenhold at night, lamps lit" loading="lazy"></figure>
-    <div class="txt">
-      <h2>Gravenhold, the last lit town</h2>
-      <p>Under the keep and the cathedral, the market still trades and Captain Hask still posts bounties. Beyond the walls, the dead no longer stay buried.</p>
-      <p>Raise your own hearth on the ruins of a dead one. You choose what to build and your villagers raise it over time. Crops grow in real time, even while you're away, and salvage fills your storehouse.</p>
+<main id="main">
+
+<section class="hero" id="top">
+  <picture>
+    <source media="(max-width: 700px)" srcset="img/raid-phone.jpg" width="864" height="954">
+    <img class="hero-art" src="img/raid.jpg" width="1920" height="1080" fetchpriority="high" alt="Five raiders in black come up the road to the torchlit stone gate of Gravenhold. One man stands in their way.">
+  </picture>
+  <div class="hero-text">
+    <h1><img src="img/logo.png" width="1400" height="510" alt="Heroes’ Reach: Chronicles of the Hollowmark"></h1>
+    <p class="hook">There is a row of graves south of Gravenhold that nobody dug. They are open, and they are empty.</p>
+    <p class="what">A dark fantasy action RPG with a painted look, in development for Windows PC.</p>
+    <p class="acts"><a class="btn" href="#town">See the game</a><a class="quiet" href="https://discord.gg/D5G8zKWHCp" rel="noopener">Join the Discord</a></p>
+  </div>
+</section>
+
+<section class="sec" id="town">
+  <div class="wrap head-split">
+    <h2 class="big">Somebody has counted us.</h2>
+    <div class="prose">
+      <p>Mountains close this land on every side, and nobody has ever crossed them. Every year a few people go missing. The rest blame the beasts, bar the doors and learn not to say the names.</p>
+      <p>This year it began early, and it has not stopped. You can hold a weapon, so you will be the one to go and look.</p>
     </div>
-    <figure class="tall"><img src="img/cathedral.jpg" alt="The cathedral and timbered houses at the edge of Gravenhold" loading="lazy"></figure>
   </div>
-</section>
-
-<section class="depth" data-lv="5" data-name="The Hollowmark" style="--tint: 24, 20, 12">
-  <div class="split flip">
-    <div class="txt">
-      <h2>The wilds hunt back</h2>
-      <p>Named monsters roam the Barrow Fields, the Blightwood, the Mirefen and the Cinderwaste. Raiders hold a walled fort in every land, and when all three beacons burn, the Dread Rifts open.</p>
+  <figure class="wide"><img src="img/town.jpg" width="1920" height="1080" loading="lazy" alt="The cobbled square of Gravenhold from above: a slate-roofed house with lit windows, market stalls, a handcart, a notice board and people going about."></figure>
+  <div class="wrap two">
+    <div class="prose">
+      <h2>Hold the gate</h2>
+      <p>Gravenhold has a market, a stable, a notice board and people with work to do. It also has raiders. When the bell rings, get to the gate.</p>
+      <p>Bring the town food, timber and metal and it builds: watch fires, barricades, a tower. Stay away, and the raiders help themselves. Or find their camp and take it all back.</p>
     </div>
-    <figure class="wide"><img src="img/fort.jpg" alt="A warrior storming a raider fort in the Hollowmark" loading="lazy"></figure>
+    <figure class="cut c"><img src="img/camp.jpg" width="1040" height="670" loading="lazy" alt="The raiders’ camp in long yellow grass: two red banners, stolen crates, a handful of raiders and their much larger captain, with the hero facing them."><figcaption>The raiders’ camp, and their captain</figcaption></figure>
   </div>
 </section>
 
-<section class="depth" data-lv="12" data-name="The fight" style="--tint: 22, 14, 12">
-  <div class="split">
-    <figure class="wide"><img src="img/fight.jpg" alt="A huntsman holding a road against frost beasts in the Frostfang Highlands" loading="lazy"></figure>
-    <div class="txt">
-      <h2>Every swing is yours</h2>
-      <p>Move with WASD and aim with the mouse. Chain light and heavy attacks into combos, roll through a wind-up, block, and time your parries.</p>
-      <p>Weapons are built from parts that change how they fight, and fire, frost, lightning and poison combo off each other.</p>
+<section class="sec" id="classes">
+  <div class="wrap">
+    <div class="head-split">
+      <h2>Who goes to look?</h2>
+      <p>Each class fights its own way, with its own weapons, skills and talents. These are the ones you can play in the game today.</p>
     </div>
-    <figure class="tall"><img src="img/cast.jpg" alt="A pyromancer's cinder barrage bursting among scarabs in the Sunscar Desert" loading="lazy"></figure>
+    <ul class="classes">
+      <li><img src="img/class-warrior.jpg" width="480" height="800" loading="lazy" alt="Warrior in steel and fur with a long sword."><b>Warrior</b><span>Heavy, brutal, hard to move.</span></li>
+      <li><img src="img/class-mage.jpg" width="480" height="800" loading="lazy" alt="Mage in a patched cloak with a candle-topped staff."><b>Mage</b><span>Fragile and terrifying.</span></li>
+      <li><img src="img/class-huntsman.jpg" width="480" height="800" loading="lazy" alt="Huntsman in fur and leather with a bow."><b>Huntsman</b><span>A bow, and a wolf at his heel.</span></li>
+      <li><img src="img/class-rogue.jpg" width="480" height="800" loading="lazy" alt="Hooded Rogue crouched with two daggers."><b>Rogue</b><span>Opens wounds, then tears them wide.</span></li>
+      <li><img src="img/class-berserker.jpg" width="480" height="800" loading="lazy" alt="Bare-chested Berserker with two axes."><b>Berserker</b><span>The more life he loses, the harder he hits.</span></li>
+      <li><img src="img/class-skald.jpg" width="480" height="800" loading="lazy" alt="Skald in a purple and gold coat with an axe."><b>Skald</b><span>Strikes on the drum. His songs fight too.</span></li>
+      <li><img src="img/class-saint.jpg" width="480" height="800" loading="lazy" alt="Hooded Ember Saint with a mace and a lantern."><b>Ember Saint</b><span>One lantern: warm to mend, hot to burn.</span></li>
+      <li><img src="img/class-lancer.jpg" width="480" height="800" loading="lazy" alt="Lancer in a travelling cloak with a tall spear."><b>Lancer</b><span>Never stands still.</span></li>
+      <li><img src="img/class-templar.jpg" width="480" height="800" loading="lazy" alt="Templar in dark red with a hammer and a round shield."><b>Templar</b><span>Every fourth blow calls down light.</span></li>
+      <li><img src="img/class-necromancer.jpg" width="480" height="800" loading="lazy" alt="Necromancer in purple and gold robes, crouched with a wand."><b>Necromancer</b><span>Whatever dies is his, once.</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="depth" data-lv="14" data-name="The deep" style="--tint: 14, 10, 12">
-  <div class="split flip">
-    <div class="txt">
-      <h2>The deep is never the same twice</h2>
-      <p>Every dungeon is rebuilt when you enter, with traps, ambushes and rising Dread, and a boss at the bottom. Clear it and it comes back deeper and richer. Below the mountains, the caves go down two floors more.</p>
+<section class="sec" id="armour">
+  <div class="wrap">
+    <div class="head-split">
+      <h2>Every piece you wear is really there</h2>
+      <p>Armour replaces the part of the body it covers, so put on the gauntlets and only the gauntlets change. Mix suits as you find them. Heroes are not all human, either: the last two here wear the same suit.</p>
     </div>
-    <figure class="wide"><img src="img/crypt.jpg" alt="A templar facing Morvane, the Hollow Bishop, in the Hollow Crypt" loading="lazy"></figure>
-  </div>
-  <figure class="full"><img src="img/forge.jpg" alt="A berserker facing Varg the Slagborn in the Forge-Pit" loading="lazy"></figure>
-  <div class="bosses"><h3>Waiting at the bottom</h3><ul></ul></div>
-</section>
-
-<section id="heroes" class="depth" data-lv="17" data-name="Heroes" style="--tint: 12, 9, 14">
-  <h2 class="center">Every people, every calling</h2>
-  <p class="center lead">Play as a human or a Deepkin, a crow-headed Rookfolk, an ash-skinned Ashborn, a Croakfolk, a Shellback or an Ursaka, and choose how they fight, from blade to grimoire to the Roach King.</p>
-  <div class="roster">
-    <div class="names" role="tablist" aria-label="Classes"></div>
-    <article class="hero-card" role="tabpanel" aria-live="polite"></article>
+    <div class="suits" tabindex="0" role="group" aria-label="Six heroes in armour. Scrolls sideways on small screens.">
+      <img src="img/suit-kingsguard.jpg" width="420" height="880" loading="lazy" alt="Blue plate edged in gold, with a crowned helm.">
+      <img src="img/suit-lionheart.jpg" width="420" height="880" loading="lazy" alt="Golden plate with a winged helm and a long red skirt.">
+      <img src="img/suit-winterguard.jpg" width="420" height="880" loading="lazy" alt="Pale steel with a fur collar and fur boots.">
+      <img src="img/suit-thornplate.jpg" width="420" height="880" loading="lazy" alt="Dark green plate with a spiked helm.">
+      <img src="img/suit-ravensteel.jpg" width="420" height="880" loading="lazy" alt="Black, purple-edged plate with feathered shoulders, on a human.">
+      <img src="img/suit-ravensteel-shellback.jpg" width="420" height="880" loading="lazy" alt="The same black and purple plate on a broad, turtle-like hero with a shell on his back.">
+    </div>
   </div>
 </section>
 
-<section id="journey" class="depth" data-lv="18" data-name="Beyond the Hollowmark" style="--tint: 8, 6, 14">
-  <h2 class="center">The road without end</h2>
-  <p class="center lead">Land after land lies past the Hollowmark, each with a camp, a fort and dungeons of its own, all the way to the edge of everything. Walk it alone, or raise armies and found a kingdom that holds back the dark.</p>
-  <ol class="road"></ol>
-</section>
-
-<section id="devlog" class="depth devlog" data-lv="60" data-name="Devlog" style="--tint: 6, 5, 8">
-  <h2 class="center">Follow the progress</h2>
-  <p class="center lead">Heroes' Reach is made by <a href="https://chaosvibe.com">ChaosVibe</a>, a small indie studio. Follow the build on <a class="discord" href="https://discord.gg/D5G8zKWHCp" target="_blank" rel="noopener">Discord</a>, or write to <a href="mailto:contact@chaosvibe.com">contact@chaosvibe.com</a> with any questions.</p>
-  <ol class="log">
-    <li><figure><img src="img/devlog/2026-11-15.jpg" alt="Gravenhold in the Unity build, with its townsfolk" loading="lazy"></figure><div><time datetime="2026-11-15">15 November 2026</time><h3>Rebuilt in Unity: the same world, a new engine</h3><p>The game is moving from the browser to Unity, so it can grow into the online world it was always meant to be. Two days in, the Unity build has caught up: real terrain with shadows, day and night, the parchment interface, hundreds of skills with new spell effects, quests, your own homestead with rooms inside, townsfolk and music.</p></div></li>
-    <li><figure><img src="img/devlog/2026-11-11.jpg" alt="Gravenhold at night with the new keep" loading="lazy"></figure><div><time datetime="2026-11-11">11 November 2026</time><h3>A grand keep, a cathedral and forts in every land</h3><p>Gravenhold rebuilt and relit, a walled fort for each land's raiders, caves under the mountains, and sixteen peoples to play.</p></div></li>
-    <li><figure><img src="img/devlog/2026-11-07.jpg" alt="The Hollow Crypt in the 7 November build" loading="lazy"></figure><div><time datetime="2026-11-07">7 November 2026</time><h3>Monsters in 3D, stances, blocks and parries</h3><p>The bestiary moved to 3D models, and fights gained blocking, parries and stances.</p></div></li>
-    <li><figure><img src="img/devlog/2026-11-03.jpg" alt="The Hollow Crypt in the first playable build" loading="lazy"></figure><div><time datetime="2026-11-03">3 November 2026</time><h3>The first playable build</h3><p>Gravenhold, three dungeons and their bosses, playable free in the browser on itch.io.</p></div></li>
-  </ol>
-  <h3 class="center wip-title">Work in progress: the move to Unity, before and after</h3>
-  <div class="wip">
-    <figure><a href="img/devlog/2026-11-15/01-gravenhold-web.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/01-gravenhold-web.jpg" alt="Gravenhold in the web build" loading="lazy"></a><figcaption>Gravenhold in the web build</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/02-gravenhold-unity-first-port.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/02-gravenhold-unity-first-port.jpg" alt="Gravenhold in the first Unity port" loading="lazy"></a><figcaption>Gravenhold in the first Unity port</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/03-gravenhold-unity-now.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/03-gravenhold-unity-now.jpg" alt="Gravenhold in Unity now, with its townsfolk" loading="lazy"></a><figcaption>Gravenhold in Unity now, with its townsfolk</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/04-gravenhold-night.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/04-gravenhold-night.jpg" alt="Gravenhold at night: lit windows and lamps" loading="lazy"></a><figcaption>Gravenhold at night: lit windows and lamps</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/05-barrow-fields-web.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/05-barrow-fields-web.jpg" alt="The Barrow Fields, web build" loading="lazy"></a><figcaption>The Barrow Fields, web build</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/06-barrow-fields-unity.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/06-barrow-fields-unity.jpg" alt="The Barrow Fields in Unity" loading="lazy"></a><figcaption>The Barrow Fields in Unity</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/07-blightwood-web.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/07-blightwood-web.jpg" alt="The Blightwood, web build" loading="lazy"></a><figcaption>The Blightwood, web build</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/08-blightwood-unity.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/08-blightwood-unity.jpg" alt="The Blightwood in Unity" loading="lazy"></a><figcaption>The Blightwood in Unity</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/09-regions-before-after.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/09-regions-before-after.jpg" alt="All eleven regions, before and after" loading="lazy"></a><figcaption>All eleven regions, before and after</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/10-hud.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/10-hud.jpg" alt="The new interface" loading="lazy"></a><figcaption>The new interface</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/11-talents.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/11-talents.jpg" alt="Talents and skills" loading="lazy"></a><figcaption>Talents and skills</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/12-world-map.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/12-world-map.jpg" alt="The world map" loading="lazy"></a><figcaption>The world map</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/13-bounty-board.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/13-bounty-board.jpg" alt="Captain Hask's bounty board" loading="lazy"></a><figcaption>Captain Hask's bounty board</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/14-homestead-building.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/14-homestead-building.jpg" alt="A barracks going up at your homestead" loading="lazy"></a><figcaption>A barracks going up at your homestead</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/15-homestead-interior.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/15-homestead-interior.jpg" alt="Inside your home" loading="lazy"></a><figcaption>Inside your home</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/16-spell-effects.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/16-spell-effects.jpg" alt="Spell effects, one per element" loading="lazy"></a><figcaption>Spell effects, one per element</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/17-animations.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/17-animations.jpg" alt="Every weapon, every move" loading="lazy"></a><figcaption>Every weapon, every move</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/18-zone-painter.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/18-zone-painter.jpg" alt="Painting the world with the zone painter" loading="lazy"></a><figcaption>Painting the world with the zone painter</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/19-fort-night.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/19-fort-night.jpg" alt="A fort at night" loading="lazy"></a><figcaption>A fort at night</figcaption></figure>
-    <figure><a href="img/devlog/2026-11-15/20-title.jpg" target="_blank" rel="noopener"><img src="img/devlog/2026-11-15/20-title.jpg" alt="The title screen" loading="lazy"></a><figcaption>The title screen</figcaption></figure>
+<section class="sec" id="wild">
+  <div class="wrap">
+    <div class="head-split">
+      <h2>Things happen out there</h2>
+      <p>Walk far enough and something is always going on. A caravan needs an escort. Grave robbers are at work. A bell stands where no church is.</p>
+    </div>
+    <div class="happen">
+      <figure class="full cut a"><img src="img/leviathan.jpg" width="1180" height="730" loading="lazy" alt="A leviathan bursts out of the dark sea beside a rocky shore, jaws wide, white foam all around it."><figcaption><b>Go fishing in the sea</b>Mind the shadow under your line.</figcaption></figure>
+      <figure class="half cut b"><img src="img/mine.jpg" width="960" height="640" loading="lazy" alt="A troll with a huge club stands in the mouth of a broken-open mine, over a much smaller hero."><figcaption><b>The sleeping mine</b>Something behind the rocks is about to break out. Then there is a way in.</figcaption></figure>
+      <figure class="half cut c"><img src="img/bell.jpg" width="960" height="640" loading="lazy" alt="A great bell on a wooden frame in the grass, with the dead crowding the hero beneath it."><figcaption><b>The unrung bell</b>Come close and it rings. The dead come to it.</figcaption></figure>
+      <figure class="half cut b"><img src="img/cave.jpg" width="1600" height="900" loading="lazy" alt="A cave behind a waterfall, lit by a small orange fire, with the hero standing inside."></figure>
+      <figure class="half cut c"><img src="img/drownmeadow.jpg" width="770" height="480" loading="lazy" alt="A plank walk between water lilies as large as houses."></figure>
+      <figure class="half cut c"><img src="img/sunperch.jpg" width="1600" height="900" loading="lazy" alt="A town of stacked red houses with pointed doors, coloured awnings and a paved square."></figure>
+      <figure class="half cut b"><img src="img/waterfall.jpg" width="1600" height="900" loading="lazy" alt="A waterfall over dark stone columns into a green pool, with purple flowers on the bank."></figure>
+    </div>
   </div>
 </section>
 
-<div class="torn" aria-hidden="true"></div>
-<section id="discord" class="final">
-  <h2>The fire returns in 2027</h2>
-  <p class="lead">Your road. Your army. Your kingdom.</p>
-  <p>Join the community to follow the build.</p>
-  <div class="cta"><a class="btn ghost discord" href="https://discord.gg/D5G8zKWHCp" target="_blank" rel="noopener">Join the Discord</a></div>
+<section class="sec crypts" id="crypts">
+  <div class="wrap">
+    <h2 class="big">No crypt is the same twice.</h2>
+    <div class="lamp" id="lamp">
+      <img class="lamp-dark" src="img/shrine.jpg" width="1280" height="720" loading="lazy" alt="A walled crypt room: a fire burns in a great bowl on a stone platform, with candles, statues and an iron gate.">
+      <img class="lamp-lit" src="img/shrine.jpg" width="1280" height="720" loading="lazy" alt="" aria-hidden="true">
+      <button class="btn small" id="lampBtn" type="button" aria-pressed="false" hidden>Light every torch</button>
+    </div>
+    <div class="crypt-grid">
+      <div class="prose">
+        <p>Each one is laid out fresh: other rooms, other traps, other things waiting in them. <span class="only-js">Move across the picture to carry the light.</span></p>
+        <p>At the bottom the gate falls shut behind you, and Morvane, the Hollow Bishop, gets up. He does not get up alone. If you put him down, there is a way deeper.</p>
+      </div>
+      <figure class="cut b">
+        <img src="img/bishop.jpg" width="770" height="485" loading="lazy" alt="The Hollow Bishop, a towering blue figure with a staff, floats over a glowing red circle on the crypt floor while the hero runs at him.">
+        <figcaption>Morvane, the Hollow Bishop</figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
+
+<section class="sec" id="crafts">
+  <div class="wrap two">
+    <div class="prose">
+      <h2>Work for your hands</h2>
+      <p>Fell trees, break ore, fish, skin what you kill. Then make something of it at the forge, the tailor’s table, the tannery or the campfire.</p>
+    </div>
+    <figure class="cut c"><img src="img/smithy-hearth.jpg" width="1600" height="612" loading="lazy" alt="Inside the smithy, the living side: a full bookshelf, a bed, a red chest, a bright rug and a lit stone hearth with antlers above it."><figcaption>Inside the smithy</figcaption></figure>
+  </div>
+</section>
+
+<section class="progress" id="progress">
+  <div class="wrap">
+    <h2>Where it stands</h2>
+    <p class="lead">Heroes’ Reach is one game you can walk through from the first grave to the bottom of a crypt, and it is still being built. Every picture here was taken from it, and any of it may change.</p>
+    <div class="state">
+      <div>
+        <h3>In the game now</h3>
+        <ul>
+          <li>The opening, your own hero, and the classes above</li>
+          <li>An open land with towns, creatures and events</li>
+          <li>Raids on Gravenhold, and the raiders’ camp</li>
+          <li>Crypts that lay themselves out, with a boss</li>
+          <li>Gathering and crafts</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Being worked on</h3>
+        <ul>
+          <li>More of the main story</li>
+          <li>Balance: how hard, how fast, how long</li>
+          <li>Armour that fits every kind of hero</li>
+          <li>More for the towns and those who want them</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Not yet</h3>
+        <ul>
+          <li>There is no public version to play</li>
+          <li>There is no release date</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="news" id="news">
+  <div class="wrap news-grid">
+    <div>
+      <h2>Follow the progress</h2>
+      <p>Heroes’ Reach is made by <a href="https://chaosvibe.com" rel="noopener">ChaosVibe</a>, a small indie studio. Follow the build on Discord, or write to <a href="mailto:contact@chaosvibe.com">contact@chaosvibe.com</a>.</p>
+    </div>
+    <p class="acts"><a class="btn" href="https://discord.gg/D5G8zKWHCp" rel="noopener">Join the Discord</a></p>
+  </div>
+</section>
+
 </main>
 
-<footer>Heroes' Reach · Chronicles of the Hollowmark · A <a href="https://chaosvibe.com">ChaosVibe</a> game · <a href="press.html">Press kit</a> · <a href="privacy.html">Privacy</a></footer>
+<footer>
+  <div class="wrap">
+    <p><b>Heroes’ Reach</b> A ChaosVibe game, in development. All pictures are in-development captures.</p>
+    <p><a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
 
-<script src="data.js"></script>
-<script src="site.js"></script>
+<script>
+(function () {
+  // The carried light in the crypt.
+  var lamp = document.getElementById('lamp'), btn = document.getElementById('lampBtn');
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var home = matchMedia('(max-width: 700px)').matches ? [46, 42] : [41, 42], at = home.slice(), to = home.slice(), raf = 0;
+  function put() { lamp.style.setProperty('--x', at[0] + '%'); lamp.style.setProperty('--y', at[1] + '%'); }
+  function step() {
+    at[0] += (to[0] - at[0]) * .14; at[1] += (to[1] - at[1]) * .14; put();
+    raf = Math.abs(to[0] - at[0]) + Math.abs(to[1] - at[1]) > .1 ? requestAnimationFrame(step) : 0;
+  }
+  function go(x, y) { to = [x, y]; if (still) { at = to.slice(); put(); } else if (!raf) raf = requestAnimationFrame(step); }
+  function follow(e) { var r = lamp.getBoundingClientRect(); go((e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100); }
+  lamp.addEventListener('pointermove', follow);
+  lamp.addEventListener('pointerdown', follow);
+  lamp.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') go(home[0], home[1]); });
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var on = lamp.classList.toggle('all');
+    btn.setAttribute('aria-pressed', on);
+    btn.textContent = on ? 'Put them out' : 'Light every torch';
+  });
+})();
+</script>
 </body>
 </html>
